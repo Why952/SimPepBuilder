@@ -1,0 +1,21 @@
+{
+  "amp": "raw_data/amp_negative.fasta",
+  "acp": "raw_data/acp_negative.fasta",
+  "cpp": "raw_data/cpp_negative.fasta",
+  "abfp": "raw_data/abfp_negative.fasta",
+  "afp": "raw_data/afp_negative.fasta",
+  "avp": "raw_data/avp_negative.fasta",
+  "app": "raw_data/app_negative.fasta",
+  "aip": "raw_data/aip_negative.fasta",
+  "aop": "raw_data/aop_negative.fasta",
+  "ahp": "raw_data/ahp_negative.fasta",
+  "adp": "raw_data/adp_negative.fasta",
+  "toxin": "raw_data/toxin_negative.fasta",
+  "hlp": "raw_data/hlp_negative.fasta",
+  "bbbp": "raw_data/bbbp_negative.fasta",
+  "cyp": "raw_data/cyp_negative.fasta",
+  "qsp": "raw_data/qsp_negative.fasta",
+  "mrp": "raw_data/mrp_negative.fasta",
+  "bitter": "raw_data/bitter_negative.fasta",
+  "umami": "raw_data/umami_negative.fasta"
+}
