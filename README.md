@@ -30,7 +30,7 @@ First, clone the repository and install the package.
 ## Installation
 
 ```bash
-git clone https://github.com/your-repo/SimPepBuilder.git
+git clone https://github.com/Why952/SimPepBuilder.git
 cd ./SimPepBuilder
 pip install -e .
 ```
@@ -92,27 +92,27 @@ KLFKKILKYL,1
 
 SimPepBuilder already provides negative candidate libraries for 19 peptide prediction tasks.
 
-| Target Task         | Task ID  |
-| ------------------- | -------- |
-| Antimicrobial       | `amp`    |
-| Anticancer          | `acp`    |
-| Cell-penetrating    | `cpp`    |
-| Antibiofilm         | `abfp`   |
-| Antifungal          | `afp`    |
-| Antiviral           | `avp`    |
-| Antiparasitic       | `app`    |
-| Anti-inflammatory   | `aip`    |
-| Antioxidant         | `aop`    |
-| Antihypertensive    | `ahp`    |
-| Antidiabetic        | `adp`    |
-| Toxic               | `toxin`  |
-| Hemolytic           | `hlp`    |
-| Blood-Brain Barrier | `bbbp`   |
-| Cyclic Peptide      | `cyp`    |
-| Quorum Sensing      | `qsp`    |
-| Marine Peptide      | `mrp`    |
-| Bitter              | `bitter` |
-| Umami               | `umami`  |
+| Target Task                 | Task ID  |
+| -------------------         | -------- |
+| Antimicrobial Peptide       | `amp`    |
+| Anticancer Peptide          | `acp`    |
+| Cell-penetrating Peptide    | `cpp`    |
+| Antibiofilm  Peptide        | `abfp`   |
+| Antifungal Peptide          | `afp`    |
+| Antiviral Peptide           | `avp`    |
+| Antiparasitic Peptide       | `app`    |
+| Anti-inflammatory Peptide   | `aip`    |
+| Antioxidant Peptide         | `aop`    |
+| Antihypertensive Peptide    | `ahp`    |
+| Antidiabetic Peptide        | `adp`    |
+| Toxic Peptide               | `toxin`  |
+| Hemolytic Peptide           | `hlp`    |
+| Blood-Brain Barrier Peptide | `bbbp`   |
+| Cyclic Peptide Peptide      | `cyp`    |
+| Quorum Sensing Peptide      | `qsp`    |
+| Marine Peptide Peptide      | `mrp`    |
+| Bitter Peptide              | `bitter` |
+| Umami  Peptide              | `umami`  |
 
 The corresponding negative libraries are managed through:
 
@@ -259,11 +259,15 @@ outputs/
 ```bibtex
 @software{simpepbuilder2026,
   title={SimPepBuilder: A Toolkit for Peptide Dataset Construction},
-  author={...},
+  author={Wang, Huiying},
   year={2026},
-  url={https://github.com/your-repo/SimPepBuilder}
+  url={https://github.com/Why952/SimPepBuilder.git}
 }
 ```
 
-```
-```
+
+## Contact <a name="contact"></a>
+If you have any questions or suggestions regarding this work, please feel free to contact us:
+- Huiying Wang: [wanghuiying@stu.ahau.edu.cn](mailto:wanghuiying@stu.ahau.edu.cn)  
+- Zhenyu Yue: [zhenyuyue@ahau.edu.cn](mailto:zhenyuyue@ahau.edu.cn)
+
