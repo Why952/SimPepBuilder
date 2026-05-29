@@ -1,0 +1,26 @@
+```gitignore
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Output files
+outputs/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+```
