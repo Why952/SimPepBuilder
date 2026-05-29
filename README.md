@@ -266,7 +266,7 @@ outputs/
 ```
 
 
-## Contact <a name="contact"></a>
+# Contact <a name="contact"></a>
 If you have any questions or suggestions regarding this work, please feel free to contact us:
 - Huiying Wang: [wanghuiying@stu.ahau.edu.cn](mailto:wanghuiying@stu.ahau.edu.cn)  
 - Zhenyu Yue: [zhenyuyue@ahau.edu.cn](mailto:zhenyuyue@ahau.edu.cn)
