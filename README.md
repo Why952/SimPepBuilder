@@ -258,8 +258,8 @@ outputs/
 
 ```bibtex
 @software{simpepbuilder2026,
-  title={SimPepBuilder: A Toolkit for Peptide Dataset Construction},
-  author={Wang, Huiying},
+  title={Resolving distributional bias improves generalization in peptide prediction},
+  author={Wang, Huiying and Kang, Leyao and Wang, Bo and Zhou, Hang and Yue, Zhenyu},
   year={2026},
   url={https://github.com/Why952/SimPepBuilder.git}
 }
