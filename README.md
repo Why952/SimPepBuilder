@@ -3,22 +3,14 @@
 
 SimPepBuilder is a Python toolkit for automated peptide dataset construction.
 
-It provides:
-
-- similarity-aware negative sampling
-- redundancy-controlled filtering
-- leakage-aware train/test splitting
-- OOD-aware test set construction
-
 Users only need to provide positive peptide sequences, while SimPepBuilder automatically constructs reproducible train/test datasets using task-specific negative candidate libraries.
 
 Compared with manually curated peptide datasets, SimPepBuilder provides:
 
 - controllable train/test splitting
-- explicit redundancy filtering
+- explicit distributional redundancy filtering
 - similarity-constrained negative construction
 - reduced train-test leakage
-- reproducible dataset generation
 - automated dataset audit reports
 
 ---
@@ -234,7 +226,6 @@ The audit report includes:
 * similarity statistics
 * redundancy statistics
 * train-test leakage estimates
-* OOD ratio estimates
 
 ---
 
